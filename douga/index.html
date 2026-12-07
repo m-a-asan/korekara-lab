@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>無料配布｜静止画ストーリー動画スキル（Claude Code用）｜人生これから研究所</title>
+<meta name="description" content="写真やAI画像をゆっくり動かし、字幕・ナレーション・BGMを重ねて語りの動画にする Claude Code 用スキルを無料でお渡しします。テーマは自由、縦型ショートにも横長にも。">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<!-- 2026-12-07 新設（CEO(カンパニー)・MASA依頼）。Substack読者向けの登録特典ページ。
+     登録すると Rondo の scenario 'douga' に入る＝1通目でスキルを渡し、翌朝から
+     『自動で売れる仕組みの作り方』の2通目へつながる（rondo-dist/src/scenarios.config.mjs）。
+     ⚠️scenario のキー名を変えると無言で既定シナリオ（日誌）へ落ちる。設定とセットで見ること。 -->
+<style>
+  :root{--navy:#123a5c;--blue:#1a73a8;--amber:#e8a020;--amber-d:#c47800;--bg:#fbfaf7;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN",sans-serif;color:#333;line-height:1.9;background:#fff;}
+  .band{height:8px;background:linear-gradient(90deg,var(--navy),var(--blue) 60%,var(--amber));}
+  .hero{background:var(--bg);text-align:center;padding:52px 20px 44px;}
+  .badge{display:inline-block;background:var(--amber);color:#fff;font-weight:bold;font-size:13px;border-radius:999px;padding:4px 16px;letter-spacing:1px;}
+  .hero h1{color:var(--navy);font-size:27px;line-height:1.5;margin:16px 0 12px;}
+  .hero .sub2{font-size:15px;color:#555;}
+  .section{max-width:640px;margin:0 auto;padding:40px 20px;}
+  h2{color:var(--navy);font-size:20px;border-left:5px solid var(--amber);padding-left:12px;margin-bottom:16px;}
+  .section p{margin-bottom:12px;}
+  ul.points{list-style:none;}
+  ul.points li{background:#fff;border:2px solid var(--navy);border-radius:12px;padding:14px 18px;margin-bottom:12px;}
+  ul.points li b{color:var(--navy);display:block;font-size:16px;}
+  table.need{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.need th,table.need td{border-bottom:1px solid #e2e7ec;padding:8px 6px;text-align:left;vertical-align:top;}
+  table.need th{color:var(--navy);white-space:nowrap;width:9em;}
+  .form-box{background:var(--bg);border:2.5px solid var(--navy);border-radius:14px;padding:26px 22px;}
+  .ftitle{color:var(--navy);font-weight:bold;font-size:18px;text-align:center;margin-bottom:12px;}
+  .form-box input[type=email]{width:100%;font-size:16px;padding:13px 14px;border:1.5px solid #c9d2db;border-radius:9px;}
+  .form-box .cf-turnstile{margin:12px 0;display:flex;justify-content:center;}
+  .form-box button{width:100%;background:var(--amber);color:#fff;border:0;border-radius:10px;font-size:17px;font-weight:bold;padding:15px;cursor:pointer;box-shadow:0 4px 0 var(--amber-d);}
+  .form-box button:disabled{opacity:.6;}
+  .status{font-size:14px;color:var(--navy);margin-top:10px;text-align:center;}
+  .namenote{font-size:13px;color:#666;margin-top:10px;}
+  .notes{font-size:12.5px;color:#666;margin-top:16px;line-height:1.8;}
+  footer{text-align:center;font-size:12px;color:#999;padding:30px 0 40px;}
+</style>
+</head>
+<body>
+<div class="band"></div>
+
+<div class="hero" data-sec="hero">
+  <div class="badge">無料プレゼント</div>
+  <h1>静止画から、語りの動画を。<br>Claude Code 用スキル</h1>
+  <p class="sub2">写真やAI画像をゆっくり動かし、字幕・ナレーション・BGMを重ねて、<br>縦型ショートや横長の動画にします。</p>
+</div>
+
+<div class="section" data-sec="about">
+  <h2>どんなスキルか</h2>
+  <ul class="points">
+    <li><b>テーマは自由</b>地元の名所、好きな歴史の人物、昔話、自分の仕事の豆知識。語れるものなら作れます。決まっていなくても、Claude が先に質問してくれます。</li>
+    <li><b>調べる・台本・読みの確認まで</b>情報源を調べて台本を作り、別のAIに事実を確かめさせ、ナレーションの読み間違いを書き出す前に見つけます。</li>
+    <li><b>BGMはその場で合成</b>動画ごとに音階・楽器が変わる和風のBGMを、スキルが作ります。音源の著作権を気にせず使えます。</li>
+  </ul>
+</div>
+
+<div class="section" style="padding-top:0;" data-sec="need">
+  <h2>必要なもの</h2>
+  <table class="need">
+    <tr><th>Claude Code</th><td>このスキルを動かす本体です</td></tr>
+    <tr><th>Python・ffmpeg</th><td>無料。入れ方は同梱の「はじめに」に書いてあります</td></tr>
+    <tr><th>VOICEVOX</th><td>無料の音声合成ソフト。公開するときは概要欄にクレジット表記が要ります</td></tr>
+    <tr><th>画像</th><td>ご自身で用意します（撮った写真・AIで作った画像）</td></tr>
+  </table>
+</div>
+
+<div class="section" id="form" data-sec="form">
+  <div class="form-box">
+    <div class="ftitle">📩 メールアドレスにお届けします</div>
+    <form id="rondo-subscribe">
+      <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" spellcheck="false" required>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAEbRcNOfgWlNIWPL"></div>
+      <!-- ハニーポット。人間には見えない。必ず空のまま送る -->
+      <div aria-hidden="true" style="position:absolute;left:-9999px">
+        <input type="text" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <button type="submit">無料でスキルを受け取る</button>
+      <p class="status" id="rondo-status" role="status" aria-live="polite"></p>
+      <p class="namenote">送信すると<b>確認メール</b>が届きます。そのメールのリンクを押すと登録完了です。<br>
+      スキルは、登録完了の直後に届く1通目でお渡しします。</p>
+    </form>
+    <div class="notes">
+      ※メール内のリンクから、<b>いつでもワンクリックで解除できます。</b><br>
+      ※ご登録情報は、上記メールの配信以外には使用しません。第三者に提供することはありません。<br>
+      ※ご登録により、翌日からメール講座『自動で売れる仕組みの作り方』（1日1通ペース）が届きます。<br>
+      ※講座のあと、教材のご案内を6回お送りします。この6回も講座の一部です。<br>
+      ※そのあとも、考え方・具体的な手順・道具の使い方を不定期でお届けします（AI・発信・仕組みづくりが中心です）。<br>
+      ※発行者の氏名・所在地・お問い合わせ先は <a href="https://korekaralab.com/info/" target="_blank" rel="noopener">運営者情報</a> をご覧ください。
+    </div>
+  </div>
+</div>
+
+<footer>© masa（人生これから研究所）</footer>
+<script>
+  // Rondoへの登録送信。/touroku/ と同じ実装で、違いは scenario と source。
+  (() => {
+    const ref = (new URLSearchParams(location.search).get('ref') || '')
+      .toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 32);
+    const source = ref ? 'douga-' + ref : 'douga';
+    const form = document.getElementById('rondo-subscribe');
+    const status = document.getElementById('rondo-status');
+    const button = form.querySelector('button[type="submit"]');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const cfToken = data.get('cf-turnstile-response');
+      if (!cfToken) {
+        status.textContent = 'bot確認を完了してから、もう一度お試しください。';
+        return;
+      }
+      button.disabled = true;
+      button.textContent = '送信中…';
+      status.textContent = '';
+      try {
+        const response = await fetch('https://rondo.jinsei-korekara-lab.workers.dev/api/subscribe', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            email: data.get('email'),
+            website: data.get('website'),
+            cfToken,
+            source,
+            scenario: 'douga',
+          }),
+        });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        form.reset();
+        status.textContent = '確認メールを送りました。受信箱のリンクを開いて登録を完了してください。';
+      } catch {
+        status.textContent = '送信できませんでした。通信状態を確認し、bot確認をやり直してください。';
+        if (window.turnstile) window.turnstile.reset(form.querySelector('.cf-turnstile'));
+      } finally {
+        button.disabled = false;
+        button.textContent = '無料でスキルを受け取る';
+      }
+    });
+  })();
+</script>
+<script src="https://rondo.jinsei-korekara-lab.workers.dev/heat.js" data-page="douga" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9961ede6882241fb98504c8c4b8fc963"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
