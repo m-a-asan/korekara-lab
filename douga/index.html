@@ -15,9 +15,12 @@
   *{margin:0;padding:0;box-sizing:border-box;}
   body{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN",sans-serif;color:#333;line-height:1.9;background:#fff;}
   .band{height:8px;background:linear-gradient(90deg,var(--navy),var(--blue) 60%,var(--amber));}
-  .hero{background:var(--bg);text-align:center;padding:52px 20px 44px;}
+  .hero{background:var(--bg);text-align:center;padding:24px 16px 28px;}
+  .hero .form-box{max-width:520px;margin:0 auto;text-align:left;background:#fff;}
+  .hero .notes{font-size:11.5px;}
+  .section.lead{padding-bottom:0;}
   .badge{display:inline-block;background:var(--amber);color:#fff;font-weight:bold;font-size:13px;border-radius:999px;padding:4px 16px;letter-spacing:1px;}
-  .hero h1{color:var(--navy);font-size:27px;line-height:1.5;margin:16px 0 12px;}
+  .hero h1{color:var(--navy);font-size:22px;line-height:1.5;margin:10px 0 16px;}
   .hero .sub2{font-size:15px;color:#555;}
   .section{max-width:640px;margin:0 auto;padding:40px 20px;}
   h2{color:var(--navy);font-size:20px;border-left:5px solid var(--amber);padding-left:12px;margin-bottom:16px;}
@@ -43,34 +46,12 @@
 <body>
 <div class="band"></div>
 
+<!-- 2026-12-07 MASA指示：一番上で最初からメールアドレスを入れられる形に（Substack記事のボタンから来た人が迷わないように）。説明文はフォームの下。 -->
 <div class="hero" data-sec="hero">
   <div class="badge">無料プレゼント</div>
   <h1>静止画から、語りの動画を。<br>Claude Code 用スキル</h1>
-  <p class="sub2">写真やAI画像をゆっくり動かし、字幕・ナレーション・BGMを重ねて、<br>縦型ショートや横長の動画にします。</p>
-</div>
-
-<div class="section" data-sec="about">
-  <h2>どんなスキルか</h2>
-  <ul class="points">
-    <li><b>テーマは自由</b>地元の名所、好きな歴史の人物、昔話、自分の仕事の豆知識。語れるものなら作れます。決まっていなくても、Claude が先に質問してくれます。</li>
-    <li><b>調べる・台本・読みの確認まで</b>情報源を調べて台本を作り、別のAIに事実を確かめさせ、ナレーションの読み間違いを書き出す前に見つけます。</li>
-    <li><b>BGMはその場で合成</b>動画ごとに音階・楽器が変わる和風のBGMを、スキルが作ります。音源の著作権を気にせず使えます。</li>
-  </ul>
-</div>
-
-<div class="section" style="padding-top:0;" data-sec="need">
-  <h2>必要なもの</h2>
-  <table class="need">
-    <tr><th>Claude Code</th><td>このスキルを動かす本体です</td></tr>
-    <tr><th>Python・ffmpeg</th><td>無料。入れ方は同梱の「はじめに」に書いてあります</td></tr>
-    <tr><th>VOICEVOX</th><td>無料の音声合成ソフト。公開するときは概要欄にクレジット表記が要ります</td></tr>
-    <tr><th>画像</th><td>ご自身で用意します（撮った写真・AIで作った画像）</td></tr>
-  </table>
-</div>
-
-<div class="section" id="form" data-sec="form">
-  <div class="form-box">
-    <div class="ftitle">📩 メールアドレスにお届けします</div>
+  <div class="form-box" id="form" data-sec="form">
+    <div class="ftitle">📩 メールアドレスを入れるだけで届きます</div>
     <form id="rondo-subscribe">
       <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" spellcheck="false" required>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAEbRcNOfgWlNIWPL"></div>
@@ -92,6 +73,33 @@
       ※発行者の氏名・所在地・お問い合わせ先は <a href="https://korekaralab.com/info/" target="_blank" rel="noopener">運営者情報</a> をご覧ください。
     </div>
   </div>
+</div>
+
+<div class="section lead" data-sec="lead">
+  <p class="sub2">写真やAI画像をゆっくり動かし、字幕・ナレーション・BGMを重ねて、縦型ショートや横長の動画にします。</p>
+</div>
+
+<div class="section" data-sec="about">
+  <h2>どんなスキルか</h2>
+  <ul class="points">
+    <li><b>テーマは自由</b>地元の名所、好きな歴史の人物、昔話、自分の仕事の豆知識。語れるものなら作れます。決まっていなくても、Claude が先に質問してくれます。</li>
+    <li><b>調べる・台本・読みの確認まで</b>情報源を調べて台本を作り、別のAIに事実を確かめさせ、ナレーションの読み間違いを書き出す前に見つけます。</li>
+    <li><b>BGMはその場で合成</b>動画ごとに音階・楽器が変わる和風のBGMを、スキルが作ります。音源の著作権を気にせず使えます。</li>
+  </ul>
+</div>
+
+<div class="section" style="padding-top:0;" data-sec="need">
+  <h2>必要なもの</h2>
+  <table class="need">
+    <tr><th>Claude Code</th><td>このスキルを動かす本体です</td></tr>
+    <tr><th>Python・ffmpeg</th><td>無料。入れ方は同梱の「はじめに」に書いてあります</td></tr>
+    <tr><th>VOICEVOX</th><td>無料の音声合成ソフト。公開するときは概要欄にクレジット表記が要ります</td></tr>
+    <tr><th>画像</th><td>ご自身で用意します（撮った写真・AIで作った画像）</td></tr>
+  </table>
+</div>
+
+<div class="section" style="padding-top:0;text-align:center;" data-sec="again">
+  <a href="#form" style="display:inline-block;background:var(--amber);color:#fff;font-weight:bold;text-decoration:none;border-radius:10px;padding:13px 28px;box-shadow:0 4px 0 var(--amber-d);">▲ 上の欄から無料で受け取る</a>
 </div>
 
 <footer>© masa（人生これから研究所）</footer>
