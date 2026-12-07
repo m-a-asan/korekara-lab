@@ -7,25 +7,44 @@
 <meta name="description" content="静止画ストーリー動画スキル ご登録者向けの受け取りページです。">
 <title>無料プレゼント｜静止画ストーリー動画スキル</title>
 <!-- 2026-12-07 新設（CEO(カンパニー)）。Rondo scenario 'douga' の1通目からだけリンクする受け取りページ。
-     zip の中身の正本は カンパニー\ショート動画\配布_静止画ストーリー動画スキル\（作り直したらzipを差し替える） -->
+     zip の中身の正本は カンパニー\ショート動画\配布_静止画ストーリー動画スキル\（作り直したらzipを差し替える）。
+     2026-12-07 MASA「説明がシンプルすぎ。Claude Codeに渡す指示文を作り、Claude Code主導でできるように」→ 全面改稿。
+     指示文の正本は 配布_静止画ストーリー動画スキル\Claude Codeに貼る指示文.txt（ここと同じ文面にそろえる） -->
 <style>
   :root{--navy:#123a5c;--blue:#1a73a8;--amber:#e8a020;--amber-d:#c47800;--bg:#fbfaf7;}
   *{margin:0;padding:0;box-sizing:border-box;}
   body{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN",sans-serif;color:#333;line-height:1.9;background:#fff;}
   .band{height:8px;background:linear-gradient(90deg,var(--navy),var(--blue) 60%,var(--amber));}
-  header{text-align:center;padding:40px 20px 22px;background:var(--bg);}
+  header{text-align:center;padding:40px 20px 26px;background:var(--bg);}
   header .kicker{color:var(--amber-d);font-weight:bold;letter-spacing:2px;font-size:13px;}
-  header h1{color:var(--navy);font-size:clamp(21px,4.4vw,30px);margin:8px 0;line-height:1.5;}
-  header p{color:#666;font-size:14.5px;}
+  header h1{color:var(--navy);font-size:clamp(22px,4.6vw,31px);margin:8px 0;line-height:1.5;}
+  header p{color:#555;font-size:15px;}
   .wrap{max-width:760px;margin:0 auto;padding:26px 18px 80px;}
   .lead{background:#fff8e8;border:2px dashed var(--amber);border-radius:12px;padding:18px 20px;font-size:15px;margin-bottom:30px;}
   .lead b{color:var(--amber-d);}
-  h2{color:var(--navy);font-size:19px;border-left:5px solid var(--amber);padding-left:12px;margin:32px 0 14px;}
+  h2{color:var(--navy);font-size:20px;border-left:5px solid var(--amber);padding-left:12px;margin:40px 0 14px;}
+  h3{color:var(--navy);font-size:16.5px;margin-bottom:6px;}
+  p.t{font-size:15px;margin-bottom:10px;}
   .card{background:#fff;border:2px solid var(--navy);border-radius:12px;box-shadow:3px 3px 0 rgba(18,58,92,.08);padding:20px 22px;margin-bottom:16px;}
-  .card h3{color:var(--navy);font-size:17px;margin-bottom:6px;}
   .card p{font-size:14.5px;color:#555;}
-  .btn{display:inline-block;background:var(--amber);color:#fff;text-decoration:none;border-radius:9px;padding:12px 22px;font-size:15px;font-weight:bold;margin-top:12px;box-shadow:0 3px 0 var(--amber-d);}
+  .step{display:flex;gap:14px;align-items:flex-start;}
+  .step .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:bold;display:flex;align-items:center;justify-content:center;font-size:16px;margin-top:2px;}
+  .btn{display:inline-block;background:var(--amber);color:#fff;text-decoration:none;border-radius:9px;padding:12px 22px;font-size:15px;font-weight:bold;margin-top:10px;box-shadow:0 3px 0 var(--amber-d);}
   .btn:hover{opacity:.92;}
+  .prompt{position:relative;background:#0f1720;color:#dfe7ef;border-radius:10px;padding:46px 18px 16px;margin-top:12px;
+          font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.8;white-space:pre-wrap;word-break:break-all;}
+  .copy{position:absolute;top:10px;right:10px;background:var(--amber);color:#fff;border:none;border-radius:7px;padding:7px 16px;font-size:13px;font-weight:bold;cursor:pointer;}
+  .copy.done{background:#2e8b57;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;}
+  .grid .card{margin:0;}
+  .grid .tag{display:inline-block;background:var(--navy);color:#fff;font-size:12px;font-weight:bold;border-radius:999px;padding:2px 12px;margin-bottom:6px;}
+  .say{background:var(--bg);border-left:4px solid var(--blue);border-radius:6px;padding:8px 14px;margin:6px 0;font-size:14.5px;}
+  table.need{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.need th,table.need td{border-bottom:1px solid #e2e7ec;padding:9px 6px;text-align:left;vertical-align:top;}
+  table.need th{color:var(--navy);white-space:nowrap;width:8.5em;}
+  details{background:#fff;border:1.5px solid #d6dde4;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14.5px;}
+  details summary{cursor:pointer;font-weight:bold;color:var(--navy);}
+  details p{margin-top:8px;color:#555;}
   code{background:#eef2f6;border-radius:5px;padding:1px 6px;font-size:13.5px;}
   .howto{background:var(--bg);border-radius:12px;padding:18px 22px;font-size:14.5px;}
   .howto ol{padding-left:22px;} .howto li{margin-bottom:8px;}
@@ -37,34 +56,124 @@
 <header>
   <div class="kicker">ご登録ありがとうございます</div>
   <h1>静止画ストーリー動画スキル</h1>
-  <p>Claude Code 用。ここからいつでも受け取れます。</p>
+  <p>Claude Code に頼むだけで、写真や画像から<br>字幕・ナレーション・BGMつきの語り動画ができます。</p>
 </header>
 
 <div class="wrap">
   <div class="lead">
     <b>まず、このページをブックマークしてください。</b><br>
-    zipは、ここから何度でも受け取れます。
+    やることは、下の指示文を Claude Code に<b>貼るだけ</b>です。<br>
+    道具の準備も、画像集めも、動画の書き出しも、Claude Code が順番に進めてくれます。<br>
+    わからないことは、そのまま Claude Code に質問すれば大丈夫です。
   </div>
 
-  <div class="card">
-    <h3>スキル本体（zip・約27KB）</h3>
-    <p>中身：スキルの手順書（SKILL.md）／動画を書き出すプログラム／切り替え効果／設定ファイルの雛形／はじめに.md（入れ方）。画像は入っていません。</p>
-    <a class="btn" href="files/story-video-skill.zip" download>スキルを受け取る（zip）</a>
+  <h2>できあがる動画</h2>
+  <p class="t">写真や画像がゆっくり寄ったり流れたりする上に、字幕とナレーション、和風のBGMが重なる「語り」の動画です。</p>
+  <div class="grid">
+    <div class="card"><span class="tag">テーマは自由</span><p>地元の名所、好きな歴史の人物、昔話、自分の仕事の豆知識。決まっていなくても、Claude Code が質問しながら一緒に決めてくれます。</p></div>
+    <div class="card"><span class="tag">形も選べる</span><p>YouTubeショートなどの縦型（60〜90秒）にも、横長の動画にもできます。</p></div>
+    <div class="card"><span class="tag">音の心配なし</span><p>BGMはその場で作る音なので、著作権を気にせず使えます。声は無料ソフトの VOICEVOX です。</p></div>
   </div>
 
-  <h2>はじめ方</h2>
-  <div class="howto">
-    <ol>
-      <li><b>道具を入れる</b>：Python・ffmpeg・VOICEVOX（すべて無料）。くわしくは zip の中の「はじめに.md」に書いてあります</li>
-      <li><b>スキルを置く</b>：zip を開き、<code>story-image-video</code> フォルダを <code>.claude\skills\</code> の中に置きます</li>
-      <li><b>VOICEVOXを起動</b>して、画像を入れたフォルダで Claude Code を開き、「◯◯の動画を作りたい」と伝えます</li>
-    </ol>
+  <h2>はじめ方（3ステップ）</h2>
+
+  <div class="card step">
+    <div class="n">1</div>
+    <div>
+      <h3>Claude Code を開く</h3>
+      <p>パソコンで Claude Code を開きます（デスクトップアプリでも、ターミナルでも大丈夫です）。<br>
+      まだの方は <a href="https://claude.com/claude-code" target="_blank" rel="noopener">claude.com/claude-code</a> から始められます（Claude の有料プランが必要です）。</p>
+    </div>
   </div>
+
+  <div class="card step">
+    <div class="n">2</div>
+    <div style="min-width:0;flex:1;">
+      <h3>この指示文をコピーして、Claude Code に貼る</h3>
+      <p>右上の「コピー」を押して、Claude Code の入力欄に貼り付け、送信します。</p>
+      <div class="prompt" id="prompt"><button class="copy" id="copyBtn">コピー</button>静止画ストーリー動画スキルを使えるようにして、動画を1本作るところまで手伝ってください。
+私はパソコンや動画づくりに詳しくないので、あなたが主導して進めてください。
+
+1. 次のURLからzipをダウンロードして展開し、中の「story-image-video」フォルダを、私のユーザーフォルダの .claude\skills\ の中に置いてください（フォルダが無ければ作ってください）。
+   https://korekaralab.com/douga/uketori/files/story-video-skill.zip
+2. 置いたら、story-image-video\SKILL.md を読んで、その手順どおりに進めてください。
+3. 動画に必要な道具（Python・ffmpeg・VOICEVOX など）がそろっているか確かめ、足りないものは、私に聞いてから入れてください。
+4. 準備ができたら、どんな動画を作りたいか、私に質問してください。
+
+進め方のお願い：
+- 専門用語はなるべく使わず、私がやることは1つずつ教えてください
+- 質問は1回に1〜3個まで、迷ったときのおすすめも付けてください</div>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="n">3</div>
+    <div>
+      <h3>Claude Code の質問に答える</h3>
+      <p>あとは、聞かれたことに答えていくだけです。途中で「入れてよいですか？」と聞かれたら、内容を見て許可してください。<br>
+      ふつうは次の順番で進みます。</p>
+      <div class="howto" style="margin-top:10px;">
+        <ol>
+          <li><b>道具の準備</b>：足りない道具を Claude Code が入れます（初回だけ・10〜20分）。VOICEVOX は初回に利用規約の画面が出るので、読んで同意してください</li>
+          <li><b>テーマを決める</b>：何の動画か、誰に見せたいか、縦か横か</li>
+          <li><b>台本</b>：Claude Code が調べて台本を作り、事実をもう一度確かめます。読んで直したいところを伝えます</li>
+          <li><b>画像</b>：下の3つのやり方から選びます</li>
+          <li><b>書き出し</b>：数分で動画ができます。見て、直したいところを伝えれば作り直してくれます</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2>画像は3つのやり方から選べます</h2>
+  <p class="t">迷ったら「おまかせ」と答えてください。混ぜて使うこともできます。</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">おまかせ</span>
+      <h3>Claude Code が写真を集める</h3>
+      <p>お城・お寺・名所・歴史上の人物など、実在するものに向いています。ウィキメディア・コモンズから、使ってよいと示された写真だけを自動で集め、動画の形にそろえます。出典も書き出してくれます。</p>
+    </div>
+    <div class="card">
+      <span class="tag">AI画像</span>
+      <h3>指示文を貼るだけ</h3>
+      <p>昔話や想像の場面に向いています。Claude Code が場面ごとの指示文を作るので、Gemini（無料）などに1枚ずつ貼って、できた画像を保存するだけ。形は Claude Code がそろえます。</p>
+    </div>
+    <div class="card">
+      <span class="tag">自分の写真</span>
+      <h3>フォルダに入れるだけ</h3>
+      <p>スマホで撮った写真など。あなたにしか出せない、いちばん強い素材です。向きや大きさは Claude Code が直します。</p>
+    </div>
+  </div>
+
+  <h2>2本目からは、こう頼むだけ</h2>
+  <p class="t">スキルは入ったままなので、次からはやりたいことを伝えるだけで始まります。</p>
+  <div class="say">「地元の◯◯城の歴史を、縦型ショートにしたい」</div>
+  <div class="say">「この写真フォルダで、旅行の思い出を1分の動画にして」</div>
+  <div class="say">「静止画の語り動画を作りたい。テーマを一緒に考えて」</div>
+
+  <h2>必要なもの</h2>
+  <table class="need">
+    <tr><th>パソコン</th><td>Windows か Mac</td></tr>
+    <tr><th>Claude Code</th><td>Claude の有料プランで使えます</td></tr>
+    <tr><th>道具</th><td>Python・ffmpeg・VOICEVOX（すべて無料）。<b>Claude Code が確かめて、入れてくれます</b></td></tr>
+    <tr><th>画像</th><td>おまかせ／AI画像／自分の写真から選べます</td></tr>
+  </table>
+
+  <h2>よくある質問</h2>
+  <details><summary>途中で止まったり、エラーが出たりしたら？</summary>
+    <p>出た文をそのまま Claude Code に伝えて「どうすればいい？」と聞いてください。原因を調べて直してくれます。</p></details>
+  <details><summary>ナレーションの読み方がおかしい</summary>
+    <p>「◯◯の読みがおかしいので直して」と伝えてください。読みを直して作り直します。書き出す前に、読み間違いをまとめて確かめる手順もスキルに入っています。</p></details>
+  <details><summary>Mac でも使えますか？</summary>
+    <p>使えます。VOICEVOX だけは、Claude Code の案内にそって公式サイトからダウンロードしてください。</p></details>
+  <details><summary>自分で入れたい（Claude Code に任せたくない）</summary>
+    <p>下のボタンから zip を受け取れます。中の「はじめに.md」に手順があります。</p>
+    <p><a class="btn" href="files/story-video-skill.zip" download>スキルを受け取る（zip・約30KB）</a></p></details>
 
   <h2>公開するときの決まり</h2>
   <div class="howto">
     <ol>
       <li>概要欄に <code>VOICEVOX:青山龍星</code> と書きます（VOICEVOXの利用規約で決まっています）</li>
+      <li>コモンズの写真を使ったら、撮影者名とライセンスを書きます（Claude Code が書く文をまとめて渡してくれます）</li>
       <li>実在の場所をAI画像で描いたときは「画像はイメージです」と書いておくと安心です</li>
       <li>作った動画は、個人でも仕事でも自由に使えます。スキル本体を配ったり売ったりするのはご遠慮ください</li>
     </ol>
@@ -74,5 +183,17 @@
     © masa（人生これから研究所）／本ページの内容の再配布・転載を禁じます。
   </footer>
 </div>
+<script>
+  document.getElementById('copyBtn').addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    const text = document.getElementById('prompt').innerText.replace(/^コピー\s*/, '').replace(/^コピーしました\s*/, '');
+    try { await navigator.clipboard.writeText(text); } catch {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    btn.textContent = 'コピーしました'; btn.classList.add('done');
+    setTimeout(() => { btn.textContent = 'コピー'; btn.classList.remove('done'); }, 2000);
+  });
+</script>
 </body>
 </html>
