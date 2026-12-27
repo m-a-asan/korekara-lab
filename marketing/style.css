@@ -1,0 +1,32 @@
+:root{--bg:#faf6ee;--ink:#372c24;--soft:#6f6052;--amber:#b0741c;--deep:#8f5e14;--card:#fffdf8;--line:#e6dac4;--board:#2f4a3e;--chalk:#f4f1e6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;background:var(--bg);color:var(--ink);font-size:16.5px;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:var(--deep)}
+.wrap{max-width:680px;margin:0 auto;padding:36px 20px 72px}
+.crumb{font-size:.84rem;color:var(--soft);margin-bottom:22px}
+.meta{font-size:.82rem;color:var(--soft);margin-bottom:8px}
+h1{font-family:"Shippori Mincho",serif;font-size:1.6rem;line-height:1.55;margin-bottom:6px}
+.sub{font-family:"Shippori Mincho",serif;font-size:1.1rem;line-height:1.7;margin-bottom:6px}
+.sub2{color:var(--soft);font-size:.95rem}
+h2{font-family:"Shippori Mincho",serif;font-size:1.22rem;line-height:1.6;margin:44px 0 16px;padding-left:12px;border-left:4px solid var(--amber)}
+article p{margin-bottom:.55em}
+.gap{height:1.3em}
+.board{background:var(--board);color:var(--chalk);border:6px solid #8a6a43;border-radius:8px;padding:20px 22px;margin:24px 0}
+.board b{display:block;font-family:"Shippori Mincho",serif;font-size:1.15rem;margin-bottom:8px}
+.board .cap{font-size:.8rem;opacity:.8}
+.board dl div{display:grid;grid-template-columns:8.5em 1fr;gap:2px 14px;padding:7px 0;border-top:1px solid rgba(244,241,230,.22)}
+.board dl div.one{grid-template-columns:1fr}
+.board dt{font-weight:700;font-size:.92rem}.board dd{font-size:.95rem}
+@media(max-width:560px){.board dl div{grid-template-columns:1fr}}
+.src{font-size:.86rem;color:var(--soft);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:26px}
+.cta p{font-size:.95rem;margin-bottom:12px}
+.btn{display:inline-block;padding:11px 20px;background:var(--deep);color:#fff;border-radius:9px;text-decoration:none;font-weight:700}
+.nav{display:flex;justify-content:space-between;gap:14px;margin-top:30px;font-size:.92rem}
+.nav a{text-decoration:none;max-width:48%}.nav small{display:block;color:var(--soft)}
+.list{list-style:none}.list li{border-bottom:1px solid var(--line)}
+.list a{display:block;padding:13px 0;color:var(--ink);text-decoration:none}
+.list a:hover b{color:var(--deep)}
+.list small{color:var(--deep);font-weight:700;margin-right:.6em}
+.list span{display:block;font-size:.9rem;color:var(--soft);line-height:1.7}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;font-size:.84rem;color:var(--soft)}
